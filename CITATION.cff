@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+type: dataset
+title: "AI Agent Sandboxes in Pictures"
+abstract: "A visual guide to running AI agents safely: isolation, network and secret controls, and the major sandbox platforms. 29 topics with diagrams and code."
+authors:
+  - family-names: Patel
+    given-names: Ashish
+    alias: ashishpatel26
+version: 1.0.0
+date-released: 2026-12-25
+license: CC-BY-4.0
+repository-code: "https://github.com/ashishpatel26/ai-agent-sandboxing-visual-guide"

@@ -1,0 +1,15 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: sandbox-default-deny
+  namespace: sandboxes
+spec:
+  podSelector: {}          # every pod in the namespace
+  policyTypes: ["Egress"]
+  egress:
+  - to:                    # allow DNS only
+    - namespaceSelector: {}
+      podSelector:
+        matchLabels: {k8s-app: kube-dns}
+    ports:
+    - {protocol: UDP, port: 53}

@@ -1,0 +1,234 @@
+[
+  {
+    "part": "Part 1",
+    "part_name": "Why sandboxes",
+    "order": 1,
+    "title": "What an agent sandbox is",
+    "file": "content/01-what-an-agent-sandbox-is.md",
+    "diagram": "diagrams/01-what-an-agent-sandbox-is.svg"
+  },
+  {
+    "part": "Part 1",
+    "part_name": "Why sandboxes",
+    "order": 2,
+    "title": "Threat model and the lethal trifecta",
+    "file": "content/02-threat-model-and-the-lethal-trifecta.md",
+    "diagram": "diagrams/02-threat-model-and-the-lethal-trifecta.svg"
+  },
+  {
+    "part": "Part 1",
+    "part_name": "Why sandboxes",
+    "order": 3,
+    "title": "The isolation ladder",
+    "file": "content/03-the-isolation-ladder.md",
+    "diagram": "diagrams/03-the-isolation-ladder.svg"
+  },
+  {
+    "part": "Part 1",
+    "part_name": "Why sandboxes",
+    "order": 4,
+    "title": "Choosing a sandbox",
+    "file": "content/04-choosing-a-sandbox.md",
+    "diagram": "diagrams/04-choosing-a-sandbox.svg"
+  },
+  {
+    "part": "Part 2",
+    "part_name": "Isolation technology",
+    "order": 5,
+    "title": "Namespaces, cgroups and seccomp",
+    "file": "content/05-namespaces-cgroups-and-seccomp.md",
+    "diagram": "diagrams/05-namespaces-cgroups-and-seccomp.svg"
+  },
+  {
+    "part": "Part 2",
+    "part_name": "Isolation technology",
+    "order": 6,
+    "title": "gVisor",
+    "file": "content/06-gvisor.md",
+    "diagram": "diagrams/06-gvisor.svg"
+  },
+  {
+    "part": "Part 2",
+    "part_name": "Isolation technology",
+    "order": 7,
+    "title": "Firecracker microVMs",
+    "file": "content/07-firecracker-microvms.md",
+    "diagram": "diagrams/07-firecracker-microvms.svg"
+  },
+  {
+    "part": "Part 2",
+    "part_name": "Isolation technology",
+    "order": 8,
+    "title": "Kata Containers",
+    "file": "content/08-kata-containers.md",
+    "diagram": "diagrams/08-kata-containers.svg"
+  },
+  {
+    "part": "Part 2",
+    "part_name": "Isolation technology",
+    "order": 9,
+    "title": "Hyper-V session sandboxes",
+    "file": "content/09-hyper-v-session-sandboxes.md",
+    "diagram": "diagrams/09-hyper-v-session-sandboxes.svg"
+  },
+  {
+    "part": "Part 3",
+    "part_name": "Building blocks",
+    "order": 10,
+    "title": "Workspace and filesystem rules",
+    "file": "content/10-workspace-and-filesystem-rules.md",
+    "diagram": "diagrams/10-workspace-and-filesystem-rules.svg"
+  },
+  {
+    "part": "Part 3",
+    "part_name": "Building blocks",
+    "order": 11,
+    "title": "Default-deny network egress",
+    "file": "content/11-default-deny-network-egress.md",
+    "diagram": "diagrams/11-default-deny-network-egress.svg"
+  },
+  {
+    "part": "Part 3",
+    "part_name": "Building blocks",
+    "order": 12,
+    "title": "Resource and time limits",
+    "file": "content/12-resource-and-time-limits.md",
+    "diagram": "diagrams/12-resource-and-time-limits.svg"
+  },
+  {
+    "part": "Part 3",
+    "part_name": "Building blocks",
+    "order": 13,
+    "title": "Secrets without exposure",
+    "file": "content/13-secrets-without-exposure.md",
+    "diagram": "diagrams/13-secrets-without-exposure.svg"
+  },
+  {
+    "part": "Part 3",
+    "part_name": "Building blocks",
+    "order": 14,
+    "title": "Snapshots and warm pools",
+    "file": "content/14-snapshots-and-warm-pools.md",
+    "diagram": "diagrams/14-snapshots-and-warm-pools.svg"
+  },
+  {
+    "part": "Part 3",
+    "part_name": "Building blocks",
+    "order": 15,
+    "title": "Session lifecycle",
+    "file": "content/15-session-lifecycle.md",
+    "diagram": "diagrams/15-session-lifecycle.svg"
+  },
+  {
+    "part": "Part 4",
+    "part_name": "What agents do inside",
+    "order": 16,
+    "title": "Code interpreter",
+    "file": "content/16-code-interpreter.md",
+    "diagram": "diagrams/16-code-interpreter.svg"
+  },
+  {
+    "part": "Part 4",
+    "part_name": "What agents do inside",
+    "order": 17,
+    "title": "Shell and coding agents",
+    "file": "content/17-shell-and-coding-agents.md",
+    "diagram": "diagrams/17-shell-and-coding-agents.svg"
+  },
+  {
+    "part": "Part 4",
+    "part_name": "What agents do inside",
+    "order": 18,
+    "title": "Browser sandbox",
+    "file": "content/18-browser-sandbox.md",
+    "diagram": "diagrams/18-browser-sandbox.svg"
+  },
+  {
+    "part": "Part 4",
+    "part_name": "What agents do inside",
+    "order": 19,
+    "title": "Computer use on a desktop",
+    "file": "content/19-computer-use-on-a-desktop.md",
+    "diagram": "diagrams/19-computer-use-on-a-desktop.svg"
+  },
+  {
+    "part": "Part 4",
+    "part_name": "What agents do inside",
+    "order": 20,
+    "title": "Long-running background jobs",
+    "file": "content/20-long-running-background-jobs.md",
+    "diagram": "diagrams/20-long-running-background-jobs.svg"
+  },
+  {
+    "part": "Part 4",
+    "part_name": "What agents do inside",
+    "order": 21,
+    "title": "Parallel forks",
+    "file": "content/21-parallel-forks.md",
+    "diagram": "diagrams/21-parallel-forks.svg"
+  },
+  {
+    "part": "Part 5",
+    "part_name": "Platforms",
+    "order": 22,
+    "title": "AWS: AgentCore sandboxes",
+    "file": "content/22-aws-agentcore-sandboxes.md",
+    "diagram": "diagrams/22-aws-agentcore-sandboxes.svg"
+  },
+  {
+    "part": "Part 5",
+    "part_name": "Platforms",
+    "order": 23,
+    "title": "Google: Agent Sandbox",
+    "file": "content/23-google-agent-sandbox.md",
+    "diagram": "diagrams/23-google-agent-sandbox.svg"
+  },
+  {
+    "part": "Part 5",
+    "part_name": "Platforms",
+    "order": 24,
+    "title": "Azure: dynamic sessions and hosted agents",
+    "file": "content/24-azure-dynamic-sessions-and-hosted-agents.md",
+    "diagram": "diagrams/24-azure-dynamic-sessions-and-hosted-agents.svg"
+  },
+  {
+    "part": "Part 5",
+    "part_name": "Platforms",
+    "order": 25,
+    "title": "E2B, Daytona and Modal",
+    "file": "content/25-e2b-daytona-and-modal.md",
+    "diagram": "diagrams/25-e2b-daytona-and-modal.svg"
+  },
+  {
+    "part": "Part 5",
+    "part_name": "Platforms",
+    "order": 26,
+    "title": "Vercel Sandbox and edge options",
+    "file": "content/26-vercel-sandbox-and-edge-options.md",
+    "diagram": "diagrams/26-vercel-sandbox-and-edge-options.svg"
+  },
+  {
+    "part": "Part 5",
+    "part_name": "Platforms",
+    "order": 27,
+    "title": "Self-hosted on Kubernetes",
+    "file": "content/27-self-hosted-on-kubernetes.md",
+    "diagram": "diagrams/27-self-hosted-on-kubernetes.svg"
+  },
+  {
+    "part": "Part 6",
+    "part_name": "Operating safely",
+    "order": 28,
+    "title": "Containing prompt injection",
+    "file": "content/28-containing-prompt-injection.md",
+    "diagram": "diagrams/28-containing-prompt-injection.svg"
+  },
+  {
+    "part": "Part 6",
+    "part_name": "Operating safely",
+    "order": 29,
+    "title": "Audit, observability and cost",
+    "file": "content/29-audit-observability-and-cost.md",
+    "diagram": "diagrams/29-audit-observability-and-cost.svg"
+  }
+]
