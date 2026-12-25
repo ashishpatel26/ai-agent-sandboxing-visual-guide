@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cd" width="932" height="504" viewBox="0 0 936 508"><style>svg{--acc:#8A2F2A;--tint:#F6ECEA;--mint:#ECD6D3;--blue:#8A2F2A;--teal:#8A2F2A;font-family:Inter,Arial,sans-serif;background:#FFFDF8}</style><rect x="14.0" y="109.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="90.8" y="129.4" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="99.39" y="138.05" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m16 18 6-6-6-6" />
+  <path d="m8 6-6 6 6 6" />
+</svg><text x="114.75" y="201.7" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">Agent code</text><rect x="249.5" y="109.0" width="201.5" height="118" rx="4" style="fill:var(--acc);stroke:var(--acc)" stroke-width="2.5"/><rect x="326.2" y="117.8" width="48" height="48" rx="3.8" style="fill:rgba(255,255,255,.22)"/><svg x="334.89" y="126.46" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+</svg><text x="350.25" y="190.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#fff" data-w="187.5">Sentry</text><text x="350.25" y="213.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#fff" data-w="187.5">user-space kernel</text><rect x="485.0" y="109.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="499.0" y="151.0" width="34" height="34" rx="2.7" style="fill:var(--acc)"/><svg x="505.12" y="157.12" width="21.76" height="21.76" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><text x="610.75" y="163.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">Gofer</text><text x="610.75" y="186.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">file access</text><rect x="720.5" y="109.0" width="201.5" height="118" rx="4" style="fill:var(--tint);stroke:var(--acc)" stroke-width="2.5"/><rect x="797.2" y="117.8" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="805.89" y="126.46" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</svg><text x="821.25" y="190.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">Host kernel</text><text x="821.25" y="213.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">small syscall set</text><rect x="249.5" y="253.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="326.2" y="261.8" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="334.89" y="270.46" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z" />
+  <path d="m7 16.5-4.74-2.85" />
+  <path d="m7 16.5 5-3" />
+  <path d="M7 16.5v5.17" />
+  <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z" />
+  <path d="m17 16.5-5-3" />
+  <path d="m17 16.5 4.74-2.85" />
+  <path d="M17 16.5v5.17" />
+  <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z" />
+  <path d="M12 8 7.26 5.15" />
+  <path d="m12 8 4.74-2.85" />
+  <path d="M12 13.5V8" />
+</svg><text x="350.25" y="334.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">Kubernetes</text><text x="350.25" y="357.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">RuntimeClass runsc</text><rect x="485.0" y="253.0" width="201.5" height="118" rx="4" style="fill:#F5EFE0;stroke:#CFCABC" stroke-width="2.5"/><rect x="561.8" y="261.8" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="570.39" y="270.46" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" />
+</svg><text x="585.75" y="334.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#55524A" data-w="187.5">Used by Modal,</text><text x="585.75" y="357.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#55524A" data-w="187.5">GKE Agent Sandbox</text><path d="M215.5 168.0 L237.5 168.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="245.5,168.0 234.1,174.2 234.1,161.8" style="fill:var(--acc)"/><path d="M451.0 168.0 L473.0 168.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,168.0 469.6,174.2 469.6,161.8" style="fill:var(--acc)"/><path d="M451.0 168.0 L708.5 168.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="716.5,168.0 705.1,174.2 705.1,161.8" style="fill:var(--acc)"/><path d="M350.25 253.0 L350.2 239.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="350.2,231.0 356.5,242.4 344.0,242.4" style="fill:var(--acc)"/><text x="468" y="498.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430">Most syscalls never reach the real kernel</text></svg>

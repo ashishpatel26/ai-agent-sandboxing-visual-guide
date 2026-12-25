@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cd" width="932" height="504" viewBox="0 0 936 508"><style>svg{--acc:#8A2F2A;--tint:#F6ECEA;--mint:#ECD6D3;--blue:#8A2F2A;--teal:#8A2F2A;font-family:Inter,Arial,sans-serif;background:#FFFDF8}</style><rect x="14.0" y="181.0" width="201.5" height="118" rx="4" style="fill:#1C2430;stroke:#1C2430" stroke-width="2.5"/><rect x="90.8" y="201.4" width="48" height="48" rx="3.8" style="fill:rgba(255,255,255,.22)"/><svg x="99.39" y="210.05" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</svg><text x="114.75" y="273.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#fff" data-w="187.5">Host with KVM</text><rect x="249.5" y="181.0" width="201.5" height="118" rx="4" style="fill:var(--acc);stroke:var(--acc)" stroke-width="2.5"/><rect x="326.2" y="189.8" width="48" height="48" rx="3.8" style="fill:rgba(255,255,255,.22)"/><svg x="334.89" y="198.45999999999998" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+</svg><text x="350.25" y="262.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#fff" data-w="187.5">Firecracker VMM</text><text x="350.25" y="285.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#fff" data-w="187.5">(Rust, minimal devices)</text><rect x="485.0" y="37.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="499.0" y="79.0" width="34" height="34" rx="2.7" style="fill:var(--acc)"/><svg x="505.12" y="85.12" width="21.76" height="21.76" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" />
+</svg><text x="610.75" y="91.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">microVM 1</text><text x="610.75" y="114.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">own kernel</text><rect x="485.0" y="181.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="499.0" y="223.0" width="34" height="34" rx="2.7" style="fill:var(--acc)"/><svg x="505.12" y="229.12" width="21.76" height="21.76" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" />
+</svg><text x="610.75" y="235.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">microVM 2</text><text x="610.75" y="258.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">own kernel</text><rect x="485.0" y="325.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="499.0" y="367.0" width="34" height="34" rx="2.7" style="fill:var(--acc)"/><svg x="505.12" y="373.12" width="21.76" height="21.76" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" />
+</svg><text x="610.75" y="379.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">microVM 3</text><text x="610.75" y="402.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="133.5">own kernel</text><rect x="720.5" y="181.0" width="201.5" height="118" rx="4" style="fill:#F5EFE0;stroke:#CFCABC" stroke-width="2.5"/><rect x="797.2" y="189.8" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="805.89" y="198.45999999999998" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" />
+</svg><text x="821.25" y="262.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#55524A" data-w="187.5">Lambda, E2B,</text><text x="821.25" y="285.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#55524A" data-w="187.5">Vercel Sandbox</text><path d="M215.5 240.0 L237.5 240.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="245.5,240.0 234.1,246.2 234.1,233.8" style="fill:var(--acc)"/><path d="M451.0 240.0 L479.4 103.8" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,96.0 484.8,108.4 472.6,105.9" style="fill:var(--acc)"/><path d="M451.0 240.0 L473.0 240.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,240.0 469.6,246.2 469.6,233.8" style="fill:var(--acc)"/><path d="M451.0 240.0 L479.4 376.2" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,384.0 472.6,374.1 484.8,371.6" style="fill:var(--acc)"/><path d="M686.5 240.0 L708.5 240.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="716.5,240.0 705.1,246.2 705.1,233.8" style="fill:var(--acc)"/><text x="468" y="498.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430">Under 5 MiB memory overhead per microVM</text></svg>

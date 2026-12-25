@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cd" width="932" height="504" viewBox="0 0 936 508"><style>svg{--acc:#1F5C66;--tint:#EEF3F2;--mint:#DCE6E6;--blue:#1F5C66;--teal:#1F5C66;font-family:Inter,Arial,sans-serif;background:#FFFDF8}</style><rect x="14.0" y="181.0" width="201.5" height="118" rx="4" style="fill:var(--acc);stroke:var(--acc)" stroke-width="2.5"/><rect x="90.8" y="201.4" width="48" height="48" rx="3.8" style="fill:rgba(255,255,255,.22)"/><svg x="99.39" y="210.05" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg><text x="114.75" y="273.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#fff" data-w="187.5">Agent job</text><rect x="249.5" y="37.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="326.2" y="57.4" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="334.89" y="66.05" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" />
+</svg><text x="350.25" y="129.7" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">CPU cap</text><rect x="249.5" y="181.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="326.2" y="201.4" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="334.89" y="210.05" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+</svg><text x="350.25" y="273.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">Memory cap</text><rect x="249.5" y="325.0" width="201.5" height="118" rx="4" style="fill:#fff;stroke:#B9B4A6" stroke-width="2.5"/><rect x="326.2" y="345.4" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="334.89" y="354.05" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg><text x="350.25" y="417.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">Timeout</text><rect x="485.0" y="181.0" width="201.5" height="118" rx="4" style="fill:#FDE2E2;stroke:#C62828" stroke-width="2.5"/><rect x="561.8" y="189.8" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="570.39" y="198.45999999999998" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg><text x="585.75" y="262.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#8E1B1B" data-w="187.5">Over limit:</text><text x="585.75" y="285.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#8E1B1B" data-w="187.5">kill or throttle</text><rect x="720.5" y="181.0" width="201.5" height="118" rx="4" style="fill:var(--tint);stroke:var(--acc)" stroke-width="2.5"/><rect x="797.2" y="189.8" width="48" height="48" rx="3.8" style="fill:var(--acc)"/><svg x="805.89" y="198.45999999999998" width="30.72" height="30.72" viewBox="0 0 24 24" fill="none" style="color:#fff" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" />
+  <path d="M15 6h1v4" />
+  <path d="m6.134 14.768.866-.5 2 3.464" />
+  <circle cx="16" cy="8" r="6" />
+</svg><text x="821.25" y="262.1" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">Budget per</text><text x="821.25" y="285.2" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430" data-w="187.5">user and task</text><path d="M215.5 240.0 L243.9 103.8" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="245.5,96.0 249.3,108.4 237.1,105.9" style="fill:var(--acc)"/><path d="M215.5 240.0 L237.5 240.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="245.5,240.0 234.1,246.2 234.1,233.8" style="fill:var(--acc)"/><path d="M215.5 240.0 L243.9 376.2" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="245.5,384.0 237.1,374.1 249.3,371.6" style="fill:var(--acc)"/><path d="M451.0 96.0 L479.4 232.2" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,240.0 472.6,230.1 484.8,227.6" style="fill:var(--acc)"/><path d="M451.0 240.0 L473.0 240.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,240.0 469.6,246.2 469.6,233.8" style="fill:var(--acc)"/><path d="M451.0 384.0 L479.4 247.8" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="481.0,240.0 484.8,252.4 472.6,249.9" style="fill:var(--acc)"/><path d="M686.5 240.0 L708.5 240.0" style="fill:none;stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="716.5,240.0 705.1,246.2 705.1,233.8" style="fill:var(--acc)"/><text x="468" y="498.6" font-family='Inter' font-size="19" font-weight="600" text-anchor="middle" style="fill:#1C2430">Runaway loops cost money and starve neighbours</text></svg>
