@@ -167,11 +167,11 @@ def pct(t, loop=LOOP):
 
 def box_css(name, rect, appear, pulses):
     cx, cy = rect[0] + rect[2] / 2, rect[1] + rect[3] / 2
-    hidden, shown = "opacity:0;transform:translateY(16px) scale(.94)", "opacity:1;transform:none"
+    hidden, shown = "opacity:.2;transform:scale(.96)", "opacity:1;transform:none"
     frames = [f"0%,{pct(appear)}{{{hidden}}}", f"{pct(appear + 0.45)}{{{shown}}}"]
     for t in pulses:
         frames += [f"{pct(t - 0.05)}{{{shown}}}", f"{pct(t + 0.15)}{{opacity:1;transform:scale(1.06)}}", f"{pct(t + 0.5)}{{{shown}}}"]
-    frames += [f"{pct(LOOP - 0.4)}{{{shown}}}", "to{opacity:0;transform:none}"]
+    frames += [f"{pct(LOOP - 0.4)}{{{shown}}}", "to{opacity:.2;transform:scale(.96)}"]
     return f".{name}{{transform-origin:{cx:.0f}px {cy:.0f}px;animation-name:{name}}}@keyframes {name}{{{''.join(frames)}}}"
 
 
@@ -230,8 +230,8 @@ def build_diagram(source, target, colour, label, outlines):
         group = node("g", under, class_=f"b a{i}")
         group.extend((path, head))
         css.append(
-            f".a{i}{{animation-name:a{i}}}@keyframes a{i}{{0%,{pct(0.5 + 0.12 * i)}{{opacity:0}}"
-            f"{pct(0.9 + 0.12 * i)},{pct(LOOP - 0.4)}{{opacity:1}}to{{opacity:0}}}}"
+            f".a{i}{{animation-name:a{i}}}@keyframes a{i}{{0%,{pct(0.5 + 0.12 * i)}{{opacity:.2}}"
+            f"{pct(0.9 + 0.12 * i)},{pct(LOOP - 0.4)}{{opacity:1}}to{{opacity:.2}}}}"
         )
         t0, t1 = start(a) + 0.1, start(a) + 0.1 + step * 0.75
         css.append(
